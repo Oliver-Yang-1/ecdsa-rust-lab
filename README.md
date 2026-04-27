@@ -15,14 +15,22 @@ Notebook: `ecdsa_from_zero_rust_lab.ipynb`
 
 ## 运行
 
-当前 notebook 使用 Python kernel 作为运行器，每个代码单元会调用本地 `rustc` 编译并运行 Rust 程序。
+当前 notebook 使用 Rust Jupyter kernel：`evcxr_jupyter`。代码单元本身就是 Rust。
 
 需要：
 
 - Python/Jupyter
 - Rust toolchain
+- Rust Jupyter kernel
 
-打开 notebook 后，先运行 helper 单元，然后逐个运行后续实验单元。
+安装 Rust kernel：
+
+```bash
+cargo install evcxr_jupyter
+evcxr_jupyter --install
+```
+
+打开 notebook 后选择 `Rust` kernel，然后逐个运行实验单元。
 
 ## 注意
 

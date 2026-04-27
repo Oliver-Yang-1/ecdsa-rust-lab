@@ -6,6 +6,7 @@ Notebooks:
 
 - `ecdsa_from_zero_rust_lab.ipynb`
 - `eddsa_from_zero_rust_lab.ipynb`
+- `ecdh_from_zero_rust_lab.ipynb`
 
 ## 内容
 
@@ -26,6 +27,16 @@ EdDSA lab:
 - seed 到 secret scalar、prefix、公钥的派生
 - EdDSA 签名 `(R, S)` 与验签 `S*B == R + k*A`
 - 错误复用 nonce 导致 secret scalar 泄露的演示
+
+ECDH lab:
+
+- 椭圆曲线点群与标量乘法
+- Alice/Bob 密钥对生成
+- 共享点 `aB == bA`
+- 从共享点经 KDF 派生对称密钥
+- 公钥验证的重要性
+- 中间人攻击演示
+- Ephemeral ECDH 与前向保密
 
 ## 运行
 

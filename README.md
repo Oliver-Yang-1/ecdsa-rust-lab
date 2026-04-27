@@ -1,10 +1,15 @@
-# ECDSA From Zero Rust Lab
+# Signature From Zero Rust Labs
 
-一个用 Rust 从 0 到 1 拆解 ECDSA 原理的 Jupyter notebook lab。
+一组用 Rust 从 0 到 1 拆解数字签名算法原理的 Jupyter notebook labs。
 
-Notebook: `ecdsa_from_zero_rust_lab.ipynb`
+Notebooks:
+
+- `ecdsa_from_zero_rust_lab.ipynb`
+- `eddsa_from_zero_rust_lab.ipynb`
 
 ## 内容
+
+ECDSA lab:
 
 - 有限域模运算
 - 椭圆曲线点与无穷远点
@@ -12,6 +17,15 @@ Notebook: `ecdsa_from_zero_rust_lab.ipynb`
 - 标量乘法 `kG`
 - ECDSA 密钥、签名、验签
 - nonce 复用导致私钥泄露的演示
+
+EdDSA lab:
+
+- Twisted Edwards 曲线
+- Edwards 点加法与取负
+- 标量乘法与基点阶
+- seed 到 secret scalar、prefix、公钥的派生
+- EdDSA 签名 `(R, S)` 与验签 `S*B == R + k*A`
+- 错误复用 nonce 导致 secret scalar 泄露的演示
 
 ## 运行
 
@@ -34,4 +48,4 @@ evcxr_jupyter --install
 
 ## 注意
 
-这里使用教学用小曲线 `y^2 = x^3 + 2x + 2 (mod 17)`。它只用于理解 ECDSA 流程，不能用于真实安全场景。
+这里使用教学用小曲线。它们只用于理解算法流程，不能用于真实安全场景。
